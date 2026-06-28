@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "skills": {
+    "adaptyv": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/adaptyv/SKILL.md",
+      "computedHash": "527fa49ed9e4db6ab65ef23cbe28b0d236ce3d000f7c48b07fda80b2942a432c"
+    },
+    "aeon": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/aeon/SKILL.md",
+      "computedHash": "8bd48a2ba056e69f3c59d16d911ce355a07d960e938b577fe4f65f2dcdfe932a"
+    },
+    "anndata": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/anndata/SKILL.md",
+      "computedHash": "f294bd25d46e1845476382cec1ee8dbf1dd8a4424908d7d402c2a47b42ec9b79"
+    },
+    "arbor": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/arbor/SKILL.md",
+      "computedHash": "05630941fb3f5518acae1c3f1f2bfd917428b86f8a46ff0891ce586b61727c67"
+    },
+    "arboreto": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/arboreto/SKILL.md",
+      "computedHash": "a08f56b32e4b9938d9de60e5255406f899fedfef941eb1194328c9f2b015b6c2"
+    },
+    "astropy": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/astropy/SKILL.md",
+      "computedHash": "b9ac7c08df670423a9de0580f9ea3a72dece5b3de9ab43396b7ab82f1c7f40a3"
+    },
+    "autoskill": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/autoskill/SKILL.md",
+      "computedHash": "48fdced8d8fb76479c360970c4e35c09250b53d326b48030d10c1a6bd23a6cb7"
+    },
+    "benchling-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/benchling-integration/SKILL.md",
+      "computedHash": "1d9aa99eb07f1c25280dacab240369a46f65e402f534ffbf79fc1a354882829b"
+    },
+    "bgpt-paper-search": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/bgpt-paper-search/SKILL.md",
+      "computedHash": "16d5f18b7e85bb60f3bd97f8f682f5ef6029c38d97412178e1acbd70d6ef8550"
+    },
+    "bids": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/bids/SKILL.md",
+      "computedHash": "ac9affb1202f479abe36e54dd530f83778baf57b7e3996c6a63c0a339b2e6c70"
+    },
+    "biopython": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/biopython/SKILL.md",
+      "computedHash": "c452b1e1c52b0146d09cb018ae8688547391e0422676e747c2b3ef586db71354"
+    },
+    "bioservices": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/bioservices/SKILL.md",
+      "computedHash": "a7a3a9a77cd562a6ab93d529da99336cdd320cb8df51f7b3544d5a6883d2e132"
+    },
+    "bulk-rnaseq": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/bulk-rnaseq/SKILL.md",
+      "computedHash": "32c2830ea312631419434d2a14c20c96156945a86f70e97a91832dba7e6c3e51"
+    },
+    "cellxgene-census": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/cellxgene-census/SKILL.md",
+      "computedHash": "b39f45cdfe465c074e14fbb62f8ad8fe2772359190ffcdf53f8ec34112f267d2"
+    },
+    "cirq": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/cirq/SKILL.md",
+      "computedHash": "8d41ca0f62f913c2993dba921d0eb86c4a41178767e47b61fe054dfd3b8ff05e"
+    },
+    "citation-management": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/citation-management/SKILL.md",
+      "computedHash": "0e2de2614610100e41121e67f3dbc560bc0435e00cdd06dd502eee87aba87335"
+    },
+    "clinical-decision-support": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/clinical-decision-support/SKILL.md",
+      "computedHash": "9b7853fcb1d41459293b3e4447f0b237fa0c964e668318b042ef51659104dd58"
+    },
+    "clinical-reports": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/clinical-reports/SKILL.md",
+      "computedHash": "72536ffa3c9223e45be3755a6e77950cac1854db9e6e6177898a278ece240118"
+    },
+    "cobrapy": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/cobrapy/SKILL.md",
+      "computedHash": "a78c7636c0002f4da54a5abf1879e3d90b2e59f178de826a79d4acae9f1a9199"
+    },
+    "consciousness-council": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/consciousness-council/SKILL.md",
+      "computedHash": "31f20c6896a8c3f0f9bb86c6ddcde6cc3858ac8b80f1174063acc912ac4ea1b3"
+    },
+    "dask": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dask/SKILL.md",
+      "computedHash": "4f61b3b06af4cf59ba0e571074fc9f32f958775332258d6eceac84211184225e"
+    },
+    "database-lookup": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/database-lookup/SKILL.md",
+      "computedHash": "dd8c8678bd3dbc9a5ffe6f97f3758776a1c9702fa65e87fc3794518884a076d9"
+    },
+    "datamol": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/datamol/SKILL.md",
+      "computedHash": "65177f2bb61e6f51d352904a0a475287d8c10406f4b2c6de79e1ea4964a35a76"
+    },
+    "deepchem": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deepchem/SKILL.md",
+      "computedHash": "7659d1b4ced260af1eb5c8322cbe39b5b9f5ef4c80d89578b847f8fe0b7fe149"
+    },
+    "deeptools": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/deeptools/SKILL.md",
+      "computedHash": "a3eff22c2dc3f86180ef4892636d54c8792355347c40592acde1132804ac1010"
+    },
+    "depmap": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/depmap/SKILL.md",
+      "computedHash": "34f33c94a142e1d63aec194933a4e2e94edd31ac64326a1e4dd6e7788a2b43ea"
+    },
+    "dhdna-profiler": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dhdna-profiler/SKILL.md",
+      "computedHash": "f0875347b9290878f8d28a5fc9e424241fa819a3b57bed3393b287180b3e3f23"
+    },
+    "diffdock": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/diffdock/SKILL.md",
+      "computedHash": "3355d1219b26c54e35e51dc474fb5706475e516db7663553d9df6d28dcbdface"
+    },
+    "dnanexus-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/dnanexus-integration/SKILL.md",
+      "computedHash": "388235d796e5bc5709b2c7f1ed1f6131974f9317221c12eab113b0d299fa3498"
+    },
+    "docx": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/docx/SKILL.md",
+      "computedHash": "b54d9b28361cdddc1532605463e29eab6e89d813d8d08eff3ed9d4742f745af7"
+    },
+    "esm": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/esm/SKILL.md",
+      "computedHash": "ef7fe7f02ca7e745e7e9e48cbcaf0fd450070c43865d014602d04f2b49e4fc1f"
+    },
+    "etetoolkit": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/etetoolkit/SKILL.md",
+      "computedHash": "48a8a7a545797b1ad9fbda154a4acdb84037d75509be4885d1b3738015bb2812"
+    },
+    "exa-search": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/exa-search/SKILL.md",
+      "computedHash": "3e19e93695cb5b9cf55178f58642aba6c53d0927a0ce5e0b2878b7c47333af8c"
+    },
+    "exploratory-data-analysis": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/exploratory-data-analysis/SKILL.md",
+      "computedHash": "cb20724e99a91c8042e61b0f9035b8ac4456a832edf264ee12a455921401de69"
+    },
+    "flowio": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/flowio/SKILL.md",
+      "computedHash": "baf812cf90ebfa3a924c2f371c64a48adeefc70099846ab2244ea8446849cd09"
+    },
+    "generate-image": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/generate-image/SKILL.md",
+      "computedHash": "937869e266b9af92acdd85344f3b1b52af615d658baedd3aec55bbd79a5467c8"
+    },
+    "geniml": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/geniml/SKILL.md",
+      "computedHash": "9c05320a1c8fdff1d41edc5a1367ed40cbda90344e797cd789364b5f6a9a55dc"
+    },
+    "geomaster": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/geomaster/SKILL.md",
+      "computedHash": "2927175609289309a8bad7ff969e1f3c636cafec1d1e3a1e92b5b843e01c36e1"
+    },
+    "geopandas": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/geopandas/SKILL.md",
+      "computedHash": "ef6dda1b0a243d7ce8a4535bac51cd1fcc54949659c65688cc8fd661b17dbfa3"
+    },
+    "get-available-resources": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/get-available-resources/SKILL.md",
+      "computedHash": "f1b66c34cd2a94b57c07e9cf859a5e6d87c81707c637c381d0e1fb8dcefad1c8"
+    },
+    "gget": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gget/SKILL.md",
+      "computedHash": "13428d07962423eaaa01ca636e82d4792276fa9417220535370a2cdda5a231c8"
+    },
+    "glycoengineering": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/glycoengineering/SKILL.md",
+      "computedHash": "8bc7bd7c59bd213a33ec20238660b3d039ff5cba52dbb46dcfaf831840204359"
+    },
+    "hugging-science": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/hugging-science/SKILL.md",
+      "computedHash": "91f84f25e38d8a7b4345c05a91203fc1e17db9701b32c40dee1270d199fefba8"
+    },
+    "hypogenic": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/hypogenic/SKILL.md",
+      "computedHash": "b215c7d2db877625de0db39c442b1ed551aee75f20bb1bd51c1e33f1406a34af"
+    },
+    "hypothesis-generation": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/hypothesis-generation/SKILL.md",
+      "computedHash": "f3c8dd9984429fbd1ff9d94bc77a9c2de66be94ac2408c28e1eed3df8deaf9e4"
+    },
+    "iso-13485-certification": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/iso-13485-certification/SKILL.md",
+      "computedHash": "95a286c8a0d304b3b261845f8d507dde0c4740c3605e859efebd5d7462065132"
+    },
+    "labarchive-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/labarchive-integration/SKILL.md",
+      "computedHash": "e43aec81bf61c93407cd6b58d394dd6307eb48c4d53a1b910abfc861f81437c2"
+    },
+    "lamindb": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lamindb/SKILL.md",
+      "computedHash": "8a1f1d8ca60c31bee090c5ffa2988f68aa702c5eac87addf090eb341df8419bb"
+    },
+    "latchbio-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/latchbio-integration/SKILL.md",
+      "computedHash": "adb9a95e1b3f28d2a023f91b0c1fd925918401f509097248d451fbf41438987d"
+    },
+    "latex-posters": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/latex-posters/SKILL.md",
+      "computedHash": "868b10b8b64438a88289d8c027ef4e8b696a33b04dbd5b449f5d3bf68573907a"
+    },
+    "literature-review": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/literature-review/SKILL.md",
+      "computedHash": "88a4e01e9ec0539e261378fe033486d4035ef6a7eedd3e9656c0e7dd02e28a26"
+    },
+    "markdown-mermaid-writing": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/markdown-mermaid-writing/SKILL.md",
+      "computedHash": "c8411d95e32a4270de8e08eb9ae81d22d736711ac6121dca9b005bd0e8ad869b"
+    },
+    "market-research-reports": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/market-research-reports/SKILL.md",
+      "computedHash": "36f60be443008ac0c60a72cc6cbc8e1547a9cd0e0b9e975cad35697a6c1ca345"
+    },
+    "markitdown": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/markitdown/SKILL.md",
+      "computedHash": "d67f76b92010a6666da9cff26a98fc65025b56a2aac107c5c13c0f3b3a0c59c5"
+    },
+    "matchms": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/matchms/SKILL.md",
+      "computedHash": "529e272aaf2cbaa06071545ff0cd3fcc940db9169d970bdc54b8be9f27a7e24e"
+    },
+    "matlab": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/matlab/SKILL.md",
+      "computedHash": "7437dedff4af83a2794c94d30c4afd2070fe9febcb9d2dd6dd86c3db0749ef6e"
+    },
+    "medchem": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/medchem/SKILL.md",
+      "computedHash": "2e8c5300a3c1c8595cf8cd714f02d5cd3687f5c05378265d307498a83678a5b0"
+    },
+    "modal": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/modal/SKILL.md",
+      "computedHash": "5e515502bca5e339b1bbffe48ac256c65209084ecae4d1fbaf618329bab4d236"
+    },
+    "molecular-dynamics": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/molecular-dynamics/SKILL.md",
+      "computedHash": "7158956f703e4d518374c550a2cd1a36da59c243e723c9d7de9bbf403943a568"
+    },
+    "molfeat": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/molfeat/SKILL.md",
+      "computedHash": "5347276a23178dbfda6f3ca90cfdf7680253da610072acdf6a9dfb6b0e2db73e"
+    },
+    "neurokit2": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/neurokit2/SKILL.md",
+      "computedHash": "3b373410c57cb17ee241895c4ea8b764649ebad93c7420af67f8d674bf62604c"
+    },
+    "neuropixels-analysis": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/neuropixels-analysis/SKILL.md",
+      "computedHash": "6b80475255c781028eb1fdda78dd56472b70331a3460b64d6c07c769311f4741"
+    },
+    "nextflow": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/nextflow/SKILL.md",
+      "computedHash": "0f2784e000d2206878678ae74f1285090cdea523ea32d595d0b466b057bbfb5b"
+    },
+    "omero-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/omero-integration/SKILL.md",
+      "computedHash": "a08f2b051211faa90d3b01913f8dbc6b9f06cbfcabe35b49a544543e9e1afa58"
+    },
+    "open-notebook": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/open-notebook/SKILL.md",
+      "computedHash": "69e90fc5c4fdb88ec75d270574ff1436a8efe11df4d2dd334e653928646e6b83"
+    },
+    "opentrons-integration": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/opentrons-integration/SKILL.md",
+      "computedHash": "0ab58c2391271eac978f722b3209b5215600bcc72868fdcb195b7b19d90378b4"
+    },
+    "pacsomatic": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/pacsomatic/SKILL.md",
+      "computedHash": "60999f46e3e7ea2f02d7eebcf8232547beb742a6d77950a07b5a7766ec9c2253"
+    },
+    "paper-lookup": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/paper-lookup/SKILL.md",
+      "computedHash": "5dd2882a5758c6c46ebed5d250c11aa8aad109ca580579e288192668f2241e00"
+    },
+    "paperzilla": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/paperzilla/SKILL.md",
+      "computedHash": "c46eabe7fda53dc4e335b02857e64b17b8746ca5f69074c7f39e83d4a34ac7ca"
+    },
+    "supabase": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase/SKILL.md",
+      "computedHash": "d414d598b9428b3e851c4ce61898649906b19e55aa7415bb42a286bd9ca2ab32"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "computedHash": "0d2c4857a7d6fdcd3fbc46e458fa4c497f029cab89a01548b3defce203003932"
+    }
+  }
+}
